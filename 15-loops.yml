@@ -1,0 +1,11 @@
+- name: demo on loops
+  hosts: local
+  connection: local
+  tasks:
+  - name: loop through a list
+    ansible.builtin.debug:
+      msg: "{{ item }}"
+    loop:
+      - one
+      - two
+      - three
