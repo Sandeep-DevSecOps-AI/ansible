@@ -1,0 +1,6 @@
+- name: Hello World
+  hosts: Client2
+  tasks:
+  - name: Print Module
+    ansible.builtin.debug:
+      msg: "Hello World"
