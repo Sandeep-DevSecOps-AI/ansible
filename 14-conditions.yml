@@ -1,5 +1,6 @@
 - name: register the variable
   hosts: local
+  connection: local
   tasks:
   - name: Register variable
     ansible.bultin.command: cat passwd | grep root
