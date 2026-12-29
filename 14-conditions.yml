@@ -8,4 +8,4 @@
     register: user_output
   - name: Print the output
     ansible.builtin.debug:
-      msg: "{{ user_output.stdout }}"
+      msg: "{{ user_output }}"
