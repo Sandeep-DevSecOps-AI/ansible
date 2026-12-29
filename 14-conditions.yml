@@ -13,3 +13,7 @@
   - name: command module test
     ansible.builtin.shell: ls -ltr > files.txt
     register: file_output
+
+  - name: print output of the file
+    ansible.builtin.debug:
+      msg: "{{ file_output }}"
