@@ -1,0 +1,24 @@
+- name: demo on datatype
+  hosts: local
+  connection: local
+  vars:
+    PROGRAM: "DevSecOps with AWS" #string
+    DURATION: 100 #integer
+    IS_LIVE: true #boolean
+    DETAILS:  #map/dictionary
+      MONTHS: 3
+      TRAINER: "Sandeep"
+    TOPICS:  #list - /[]
+      - "Linux"
+      - "Docker"
+      - "Kubernetes"
+
+  tasks:
+  - name: print the variables
+    ansible.builtin.debug:
+      msg:
+        - "Program Name is {{ PROGRAM }}"
+        - "Duration is {{ DURATION }}"
+        - "Is Live? {{ IS_LIVE }}"
+        - "Details are {{ DETAILS }}"
+        - "Topics are {{ TOPICS }}"

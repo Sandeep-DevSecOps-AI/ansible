@@ -1,0 +1,12 @@
+- name: name of priority of variables
+  hosts: local
+  connection: local
+  vars_files:
+    - course.yml
+  vars:
+    COURSE: "DEVOPS WITH TASK LEVEL VARIABLE"
+  tasks:
+  - name: print the variables
+    ansible.builtin.debug:
+      msg:
+        - "Course Name is {{ COURSE }}"
