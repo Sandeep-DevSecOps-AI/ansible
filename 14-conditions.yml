@@ -6,3 +6,6 @@
     #ansible.bultin.command: cat passwd | grep root
     ansible.builtin.shell: cat /etc/passwd | grep root
     register: user_output
+  - name: Print the output
+    ansible.builtin.debug:
+      msg: "{{ user_output.stdout }}"
