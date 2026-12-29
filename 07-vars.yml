@@ -1,0 +1,20 @@
+- name: variables and prompts
+  hosts: local
+  connection: local
+  vars_prompt:
+    - name: "COURSE"
+      prompt: "Enter the course name:"
+      private: no
+    - name: "DURATION"
+      prompt: "Enter the duration:"
+      private: no
+    - name: "TRAINER"
+      prompt: "Enter the trainer name:"
+      private: yes
+  tasks:
+  - name: print the variables
+    ansible.builtin.debug:
+      msg:
+        - "Course Name is {{ COURSE }}"
+        - "Duration is {{ DURATION }}"
+        - "Trainer Name is {{ TRAINER }}"
