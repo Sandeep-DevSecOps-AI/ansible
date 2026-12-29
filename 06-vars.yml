@@ -8,10 +8,7 @@
     ansible.builtin.debug:
     vars:
       COURSE: "DEVOPS WITH TASK LEVEL VARIABLE"
-      
-  - name: print the variables
-    ansible.builtin.debug:
-      msg:
+    msg:
         - "Course Name is {{ COURSE }}"
         - "Duration is {{ DURATION }}"
         - "Trainer Name is {{ TRAINER }}"
