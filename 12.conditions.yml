@@ -1,0 +1,10 @@
+- name: demo on conditions
+  hosts: local
+  connection: local
+  vars:
+    IS_LIVE: true
+  tasks:
+  - name: check if the program is live
+    ansible.builtin.debug:
+      msg: "Program is Live"
+    when: IS_LIVE
