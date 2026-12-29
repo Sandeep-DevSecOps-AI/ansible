@@ -1,6 +1,6 @@
 ---
 - name: ping the server
-  hosts: Client1
+  hosts: client1
   tasks:
   - name: ping the webserver
     ansible.builtin.ping:
