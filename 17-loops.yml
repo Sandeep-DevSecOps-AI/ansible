@@ -1,0 +1,13 @@
+- name: install packages using loops
+  hosts: local
+  connection: local
+  become: yes
+  tasks:
+  - name: install packages
+    ansible.builtin.package:
+      name: "(( item.name ))"
+      state: "{{ item.state }}"
+    loop:  # list
+    - { name: "mysql", state: "present" }  #map+
+    - { name: "nginx", state: "abscent" }
+    - { name: "zip", state: "abscent" }
