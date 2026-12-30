@@ -6,7 +6,7 @@
   tasks:
   - name: greeting
     ansible.builtin.debug:
-      msg: { Hello Sandeep, {{ GREETINGS | default('Good Morning') }} }
+      msg: " Hello Sandeep, {{ GREETINGS | default('Good Morning') }}"
 
   - name: convert string to list
     ansible.builtin.debug:
