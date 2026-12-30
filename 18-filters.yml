@@ -22,7 +22,7 @@
 
   - name: read students yaml
     ansible.builtin.set_fact: # this module is used to set the value of a variable in ansible
-      students_yml: "{{ lookup('file', 'students.yml') | from_yaml }}" 
+      students_yml: "{{ lookup('file', 'students.yaml') | from_yaml }}" 
       # This step reads the contents of the students.yml file and converts it from YAML format into a JSON structure.
 
   - name: convert yaml to json
