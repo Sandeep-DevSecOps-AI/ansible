@@ -4,4 +4,4 @@
   tasks:
   - name: greeting
     ansible.builtin.debug:
-      msg: { Hello Sandeep, {{ GREETINGS }} }
+      msg: { Hello Sandeep, {{ GREETINGS | default(Good Mroning) }} }
